@@ -1,0 +1,10 @@
+# 贡献指南
+
+感谢你对本项目的兴趣！以下是参与贡献的步骤：
+
+## 如何贡献
+
+1. **Fork 仓库**：点击右上角的 Fork 按钮
+2. **克隆你的 Fork**：
+   ```bash
+   git clone https://github.com/你的用户名/my-first-project.git
